@@ -12,6 +12,10 @@
     <modules>
         <module>common</module>
         <module>engine-core</module>
+        <module>gateway-service</module>
+        <module>engine-service</module>
+        <module>settlement-service</module>
+        <module>marketdata-service</module>
     </modules>
 
     <properties>
